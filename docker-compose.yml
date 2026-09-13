@@ -1,0 +1,16 @@
+# Optional live canaries. Default asdf:test-system does not start these.
+#   docker compose up -d
+#   DOC_EXTRACT_DOCLING_URL=http://127.0.0.1:5001 \
+#   DOC_EXTRACT_UNSTRUCTURED_URL=http://127.0.0.1:8000 \
+#     ros -e '(asdf:test-system "doc-extract-parity")' -q
+services:
+  docling:
+    image: ghcr.io/docling-project/docling-serve:v1.5.1
+    ports:
+      - "5001:5001"
+    environment:
+      DOCLING_SERVE_ENABLE_UI: "0"
+  unstructured:
+    image: downloads.unstructured.io/unstructured-io/unstructured-api:0.0.80
+    ports:
+      - "8000:8000"

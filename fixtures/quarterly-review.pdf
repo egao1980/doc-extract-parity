@@ -1,0 +1,42 @@
+%PDF-1.1
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 316 >>
+stream
+BT /F1 18 Tf 72 720 Td (Quarterly Review) Tj ET
+BT /F1 14 Tf 72 686 Td (Summary) Tj ET
+BT /F1 12 Tf 72 656 Td (The board reviewed Q3 results.) Tj ET
+BT /F1 14 Tf 72 628 Td (Metrics) Tj ET
+BT /F1 12 Tf 72 598 Td (Metric Value) Tj ET
+BT /F1 12 Tf 72 570 Td (Revenue 12) Tj ET
+BT /F1 12 Tf 72 542 Td (Headcount 4) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Title (Quarterly Review) /Author (egao1980) >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000608 00000 n 
+0000000678 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /Info 6 0 R >>
+startxref
+744
+%%EOF
