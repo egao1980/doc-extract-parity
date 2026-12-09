@@ -1,7 +1,7 @@
 (defsystem "doc-extract-parity"
   :version "0.1.0"
   :description "Shared fixture corpus + section-shape parity for doc-extract backends"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("doc-extract-protocol")
   :serial t
