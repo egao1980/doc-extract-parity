@@ -13,7 +13,7 @@
   :in-order-to ((test-op (test-op "doc-extract-parity/tests"))))
 
 (defsystem "doc-extract-parity/tests"
-  :depends-on ("doc-extract-parity" "rove")
+  :depends-on ("doc-extract-parity" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
